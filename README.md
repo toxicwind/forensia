@@ -1,12 +1,12 @@
 # 🔮 Forensia
 
-> **Hydration-integrity auditor** — poison-as-sensor for the pens estate.
+> **Hydration-integrity auditor** — poison-as-sensor for the pens Pens.
 
 Forensia productizes the **conversation-poison pattern** documented on hosted
 agent platforms (2026-10-30 dossier): a GC-less indirection layer + eager
 hydration + conversation-scoped propagation turns one orphaned handle into a
 permanent brick. The pattern is platform-independent. This product audits OUR
-estate for its local analogs and emits a **poison dossier**.
+Pens for its local analogs and emits a **poison dossier**.
 
 ## The pattern ↔ our environment (the correlation)
 

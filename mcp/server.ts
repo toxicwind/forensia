@@ -1,6 +1,6 @@
 /**
  * Forensia MCP server — exposes the poison-sensor over MCP for thresher/
- * mesh-gateway federation, so any estate agent can audit hydration integrity
+ * mesh-gateway federation, so any Pens agent can audit hydration integrity
  * and toggle experiments without shelling out.
  *
  * Run: bun run mcp/server.ts  (stdio transport; thresher upstream config

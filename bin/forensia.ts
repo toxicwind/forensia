@@ -1,11 +1,11 @@
 #!/usr/bin/env bun
 /**
- * Forensia (Φορενσία) — hydration-integrity auditor for the pens estate.
+ * Forensia (Φορενσία) — hydration-integrity auditor for the pens Pens.
  *
  * Productizes the "conversation poison" pattern observed on hosted agent
  * platforms (2026-10-30 dossier): GC-less indirection + eager hydration +
  * conversation-scoped propagation turn one orphaned handle into a permanent
- * brick. The pattern is platform-independent; this tool audits OUR estate for
+ * brick. The pattern is platform-independent; this tool audits OUR Pens for
  * its local analogs and emits a poison dossier.
  *
  * Detectors (each maps 1:1 to a pattern element):
@@ -323,7 +323,7 @@ async function main(): Promise<void> {
 				? [{
 						detector: "agent-dir-poison",
 						severity: "critical" as const,
-						detail: `ambient env carries RELATIVE PI_CODING_AGENT_DIR=${AGENT_DIR.override} — every consumer honoring it resolves the agent dir against its own cwd (per-directory config split-brain; the local Everstore-handle analog). Fixed upstream: .profile and estate/config/dots export it absolute; something between re-exports it relative.`,
+						detail: `ambient env carries RELATIVE PI_CODING_AGENT_DIR=${AGENT_DIR.override} — every consumer honoring it resolves the agent dir against its own cwd (per-directory config split-brain; the local Everstore-handle analog). Fixed upstream: .profile and Pens/config/dots export it absolute; something between re-exports it relative.`,
 					}]
 				: []),
 			...findings,

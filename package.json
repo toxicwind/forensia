@@ -1,7 +1,7 @@
 {
   "name": "forensia",
   "version": "0.1.0",
-  "description": "Hydration-integrity auditor — poison-as-sensor for the pens estate",
+  "description": "Hydration-integrity auditor — poison-as-sensor for the pens Pens",
   "private": true,
   "type": "module",
   "bin": {

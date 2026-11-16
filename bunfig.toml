@@ -1,4 +1,4 @@
-# bunfig.toml — maximal estate scaffold defaults, applied to forensia.
+# bunfig.toml — maximal Pens scaffold defaults, applied to forensia.
 # Proven patterns borrowed from oh-my-pi + vendored/bun + DelendAI.
 
 telemetry = false
