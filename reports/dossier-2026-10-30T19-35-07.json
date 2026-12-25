@@ -37,7 +37,7 @@
     "experiment.agent-dir-split-brain.delta": "{}",
     "experiment.agent-dir-split-brain.overridePresent": true,
     "experiment.agent-dir-split-brain.overrideRelative": true,
-    "experiment.agent-dir-split-brain.liveResolved": "/home/toxic/pens/geode/products/forensia/.tau/agent",
+    "experiment.agent-dir-split-brain.liveResolved": "/home/toxic/pens/geode/product/forensia/.tau/agent",
     "experiment.agent-dir-split-brain.cleanResolved": "/home/toxic/.tau/agent",
     "experiment.agent-dir-split-brain.cwdDependent": false
   }

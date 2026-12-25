@@ -1,4 +1,4 @@
-# Session retrospective dossier — 2026-10-30 (tau @ awrawr-pc)
+# Session retrospective dossier — 2026-10-30 (tau @ pens)
 
 ## 1. Poison-pattern correlation table (hosted-platform → our Pens)
 
@@ -44,7 +44,7 @@ codeflux-patchling workflow/no build). github.io opt-in ONLY — doctrine in roo
 
 ## New pens topology (post-session)
 
-pens/{Pens,geode,barn,ranch,olympus,dedicated,forge,nomenclator,ergasterion,...}
+pens/{Pens,geode,barn,ranch,olympus,dedicated,forge,nomenclator,flux,...}
 - dedicated: dedicated-server-ops (deploy plane)
 - forge: router/flock-proxy, codeflux-patchling, anvil (mutation plane)
 - nomenclator: names/aliases/injection master (4 products to seed)
